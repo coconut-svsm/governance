@@ -2,6 +2,10 @@
 
 ## SVSM Development Call
 
+### December 2026
+
+* [December 2nd, 2026](devel-call-2026-12-02.md)
+
 ### November 2026
 
 * [November 25th, 2026](devel-call-2026-11-25.md)
