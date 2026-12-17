@@ -4,6 +4,7 @@
 
 ### December 2026
 
+* [December 16th, 2026](devel-call-2026-12-16.md)
 * [December 9th, 2026](devel-call-2026-12-09.md)
 * [December 2nd, 2026](devel-call-2026-12-02.md)
 
